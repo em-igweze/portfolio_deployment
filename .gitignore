@@ -1,0 +1,23 @@
+# Node modules and build artifacts
+/portfolio_frontend/node_modules
+/portfolio_frontend/dist
+
+# Python virtual environment
+/portfolio_backend/venv
+
+# Database file (SQLite database)
+/portfolio_backend/src/database/app.db
+
+# Environment variables (if any)
+.env
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
